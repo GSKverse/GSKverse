@@ -49,7 +49,7 @@ Sensor front-ends, biosignal processing and safety-critical design. Educational 
 
 ## 🎓 Academic projects
 
-My university projects from SRM Institute of Science and Technology and UMass Dartmouth, documented and re-implemented with reproducible code.
+University projects, documented and re-implemented with reproducible code.
 
 | # | Project | Summary |
 |---|---|---|
@@ -75,6 +75,3 @@ My university projects from SRM Institute of Science and Technology and UMass Da
 - **Medical devices & quality:** ISO 13485 · FDA 21 CFR 820 · CAPA · NCR · DHR · GDP · Six Sigma Yellow Belt
 - **Clinical equipment:** CT · Ultrasound · X-ray · Fluoroscopy · Ventilators · Patient monitors
 - **Engineering tools:** MATLAB · NI Multisim · Git / GitHub Actions
-
-## 📫 Connect
-[LinkedIn](https://linkedin.com/in/gudipudi-sravankumar) · gudipudi.sravan.kumar@gmail.com
