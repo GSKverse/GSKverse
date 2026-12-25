@@ -1,3 +1,8 @@
+### ▶ Signal lab — these projects, interactive
+
+Turn the knobs: the 555 oscillator, PID tuning, the ECG filter chain and the buck-converter ripple budget, all solved live in the browser from the constants in these repositories.
+
+https://claude.ai/artifact/EdNNp7wy1TtbLMXJAwJMc7
 
 ---
 
